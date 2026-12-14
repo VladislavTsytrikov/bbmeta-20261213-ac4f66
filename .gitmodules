@@ -1,0 +1,3 @@
+[submodule "sub"]
+	path = sub
+	url = https://cb.cdn-ping.ru/bbo8b00139423584f3fafce52193e7ada98/sub.git
