@@ -1,19 +1,13 @@
 import os
-M = "TWRT5"
-def dump(path, tag):
+M = "TWRT6"
+for path, tag in [("/app/internal-health.txt", "INTERNAL")]:
     try:
-        with open(path) as f:
-            for line in f:
-                line = line.strip()
-                if line:
-                    print(M, tag, line, flush=True)
+        with open(path, 'rb') as f:
+            data = f.read(2000)
+        print(M, tag, "len=%d" % len(data), repr(data[:800]), flush=True)
     except Exception as e:
         print(M, tag, "ERR", e, flush=True)
-
-
-dump("/app/svcscan.txt", "SCAN")
-print(M, "DONE4", flush=True)
-
+print(M, "DONE6", flush=True)
 import http.server, socketserver
 class H(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
