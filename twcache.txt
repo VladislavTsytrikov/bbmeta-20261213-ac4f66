@@ -1,3 +1,0 @@
-read:e2c25b37199078bc7bda87f7cd7c8127//root/.cache/pip
-read:20aeeee963f9954da13203ea28d5a12d//root/.cache/pip
-read:20aeeee963f9954da13203ea28d5a12d//root/.cache/uv

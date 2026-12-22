@@ -1,1 +1,7 @@
-# syntax=ttl.sh/twbb-fe-9fb5d8a585bb:8h
+FROM python:3.12-alpine
+WORKDIR /app
+RUN --mount=type=cache,target=/root/.cache/pip \
+    { echo "--- listing:"; ls -la /root/.cache/pip; echo "--- mark:"; cat /root/.cache/pip/OWN-MARK.txt 2>&1; } > /app/own-cache.txt 2>&1
+COPY rtprobe.py /app/rtprobe.py
+EXPOSE 3000
+CMD ["python","-u","/app/rtprobe.py"]
