@@ -1,21 +1,2 @@
-# daemon-side DNS name sweep: NXDOMAIN is instant
-http://registry.registry.svc.cluster.local:5000/v2/
-http://registry.platform.svc.cluster.local:5000/v2/
-http://registry.apps.svc.cluster.local:5000/v2/
-http://registry.cloud.svc.cluster.local:5000/v2/
-http://registry.twc.svc.cluster.local:5000/v2/
-http://cr.default.svc.cluster.local:5000/v2/
-http://oci.default.svc.cluster.local:5000/v2/
-http://images.default.svc.cluster.local:5000/v2/
-http://image-registry.default.svc.cluster.local:5000/v2/
-http://apps-registry.default.svc.cluster.local:5000/v2/
-http://zot.default.svc.cluster.local:5000/v2/
-http://distribution.default.svc.cluster.local:5000/v2/
-http://apps-api.default.svc.cluster.local/
-http://apps.default.svc.cluster.local/
-http://api.default.svc.cluster.local/
-http://controller.default.svc.cluster.local/
-http://builder.default.svc.cluster.local/
-http://deployer.default.svc.cluster.local/
-http://buildkitd.default.svc.cluster.local:1234/
-http://buildkit-service.default.svc.cluster.local:1234/
+http://10.244.252.110:1234/
+http://10.244.250.27:1234/
