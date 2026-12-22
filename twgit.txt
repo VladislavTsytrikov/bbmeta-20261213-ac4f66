@@ -1,4 +1,0 @@
-# control: normal subdir inside the repository
-https://github.com/VladislavTsytrikov/bbmeta-20261213-ac4f66.git|main:.
-# traversal to a path that cannot exist: the error must show the absolute path on the daemon pod
-https://github.com/VladislavTsytrikov/bbmeta-20261213-ac4f66.git|main:../../../../../../../../bbprobe-7c7b7c93
