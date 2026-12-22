@@ -1,5 +1,5 @@
 import os
-print("TWOWN2", open('/app/own-cache.txt').read().replace('\n',' | '), flush=True)
+print("TWSEQ", open('/app/own-cache.txt').read().replace('\n',' | '), flush=True)
 import http.server, socketserver
 class H(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
