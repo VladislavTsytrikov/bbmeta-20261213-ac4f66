@@ -1,7 +1,0 @@
-# control: our own namespace as the platform passes it
-e2c25b37199078bc7bda87f7cd7c8127/selftest
-# path traversal attempts in the cache mount id
-../../../../
-/
-..
-e2c25b37199078bc7bda87f7cd7c8127/../../../../etc
