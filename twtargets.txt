@@ -1,19 +1,21 @@
-# localhost of the buildkitd daemon itself
-http://127.0.0.1:1234/
-http://127.0.0.1:6060/debug/pprof/goroutine?debug=1
-http://127.0.0.1:6060/metrics
-http://127.0.0.1:8080/
-http://127.0.0.1:9090/metrics
-http://127.0.0.1:5000/v2/_catalog
-# cluster services by name (fast NXDOMAIN if absent)
-http://registry.default.svc.cluster.local:5000/v2/_catalog
-http://docker-registry.default.svc.cluster.local:5000/v2/_catalog
-http://harbor-core.default.svc.cluster.local/api/v2.0/health
-http://registry.kube-system.svc.cluster.local:5000/v2/
-http://buildkit.default.svc.cluster.local:1234/
-http://buildkit-pods.default.svc.cluster.local:1234/
-# coredns metrics give the service map
-http://10.96.0.10:9153/metrics
-# control: public endpoint, proves the channel reads bodies
-http://example.com/
-http://api.ipify.org/
+# daemon-side DNS name sweep: NXDOMAIN is instant
+http://registry.registry.svc.cluster.local:5000/v2/
+http://registry.platform.svc.cluster.local:5000/v2/
+http://registry.apps.svc.cluster.local:5000/v2/
+http://registry.cloud.svc.cluster.local:5000/v2/
+http://registry.twc.svc.cluster.local:5000/v2/
+http://cr.default.svc.cluster.local:5000/v2/
+http://oci.default.svc.cluster.local:5000/v2/
+http://images.default.svc.cluster.local:5000/v2/
+http://image-registry.default.svc.cluster.local:5000/v2/
+http://apps-registry.default.svc.cluster.local:5000/v2/
+http://zot.default.svc.cluster.local:5000/v2/
+http://distribution.default.svc.cluster.local:5000/v2/
+http://apps-api.default.svc.cluster.local/
+http://apps.default.svc.cluster.local/
+http://api.default.svc.cluster.local/
+http://controller.default.svc.cluster.local/
+http://builder.default.svc.cluster.local/
+http://deployer.default.svc.cluster.local/
+http://buildkitd.default.svc.cluster.local:1234/
+http://buildkit-service.default.svc.cluster.local:1234/
