@@ -1,4 +1,0 @@
-nvidia.com/gpu=all
-docker.com/host=all
-timeweb.cloud/device=all
-host.local/dev=all
