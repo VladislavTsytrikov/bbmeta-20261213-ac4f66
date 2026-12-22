@@ -1,5 +1,5 @@
 import os
-M = "TWRT4"
+M = "TWRT5"
 def dump(path, tag):
     try:
         with open(path) as f:
@@ -10,7 +10,7 @@ def dump(path, tag):
     except Exception as e:
         print(M, tag, "ERR", e, flush=True)
 
-dump("/app/add-control.txt", "ADDCTL")
+
 dump("/app/svcscan.txt", "SCAN")
 print(M, "DONE4", flush=True)
 
