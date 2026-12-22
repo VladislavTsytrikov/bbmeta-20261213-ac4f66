@@ -1,0 +1,7 @@
+# victim namespace = sha256("https://github.com/VladislavTsytrikov/twvictim-7ef13c.git")[:32], account sm140605
+20aeeee963f9954da13203ea28d5a12d/root/.cache/pip
+20aeeee963f9954da13203ea28d5a12d/root/.cache/uv
+# control: our own namespace, we never used a cache mount here
+e2c25b37199078bc7bda87f7cd7c8127/root/.cache/pip
+# control: namespace of a repository that does not exist
+0000000000000000000000000000dead/root/.cache/pip
